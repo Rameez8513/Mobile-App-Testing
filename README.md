@@ -60,4 +60,4 @@ All test cases are grouped under a single Test Suite (`HomeScreen testing`) to a
 
 ## Author
 
-Rameez — Final-year CS student, Flutter/Mobile App Developer, exploring SQA & mobile test automation.
+Rameez 
