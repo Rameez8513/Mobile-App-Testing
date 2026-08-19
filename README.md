@@ -51,6 +51,12 @@ All test cases are grouped under a single Test Suite (`HomeScreen testing`) to a
 4. Click **Run** and select the connected device
 5. View results under `Reports/`
 
+## Screenshots
+
+![Test Execution](SQA.png)
+
+![Test Report](SQA1.png)
+
 ## Key Learnings
 
 - Real-device setup and debugging (ADB, USB debugging, device detection)
